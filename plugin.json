@@ -1,0 +1,15 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "giant-delay-trace",
+  "version": "0.1.0",
+  "description": "Inspect request timelines from local synthetic JSON or JSONL traces.",
+  "author": {"name": "giant.ai.studio"},
+  "extensions": {"com.openai": {"interface": {
+    "displayName": "GiAnt Delay Trace",
+    "shortDescription": "Inspect request delays",
+    "longDescription": "Compare timing by request and stage using a local viewer and synthetic traces.",
+    "developerName": "giant.ai.studio",
+    "category": "Developer Tools",
+    "capabilities": ["Interactive"]
+  }}}
+}
